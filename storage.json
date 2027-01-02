@@ -1,0 +1,9 @@
+{
+ "schema": 1,
+ "measured_at": "2027-01-03 00:20 KST",
+ "site_bytes": 71792317,
+ "limit_bytes": 1073741824,
+ "percent": 6.7,
+ "warn_percent": 80,
+ "method": "dist 전체 파일 바이트 합계(GitHub Pages 게시 사이트 한도 1 GiB 기준 · 깃 객체·이력 제외)"
+}
